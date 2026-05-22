@@ -1,0 +1,356 @@
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .product__cards {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .header__content-title {
+        font-size: 60px;
+    }
+
+    .header__content-subtitle {
+        font-size: 30px;
+    }
+
+    .header__content-price {
+        font-size: 40px;
+        padding: 25px 50px;
+    }
+}
+
+
+/* O'rta ekranlar */
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+
+    /* Header nav */
+    .header__nav-link {
+        font-size: 15px;
+        padding: 18px 10px;
+    }
+
+    .header__nav-logo {
+        font-size: 28px;
+        padding: 10px 14px;
+    }
+
+    /* Hero */
+    .header__content {
+        height: calc(100vh - 120px);
+    }
+
+    .header__content-title {
+        font-size: 48px;
+    }
+
+    .header__content-subtitle {
+        font-size: 24px;
+    }
+
+    .header__content-text {
+        font-size: 16px;
+    }
+
+    .header__content-price {
+        font-size: 32px;
+        padding: 20px 36px;
+    }
+
+    .header__content-button {
+        font-size: 16px;
+        padding: 14px 40px;
+    }
+
+    /* Product */
+    .product__cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Branch */
+    .branch__title {
+        font-size: 38px;
+    }
+
+    /* Footer */
+    .footer__list {
+        flex-wrap: wrap;
+        margin-top: 50px;
+        gap: 14px;
+    }
+
+    /* Info (About page) */
+    .info__title p {
+        font-size: 42px;
+    }
+}
+
+
+/* Planshet */
+@media (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    }
+
+    /* Header top */
+    .header__top .container {
+        flex-direction: column;
+        gap: 12px;
+        padding: 14px 12px;
+    }
+
+    .header__top-list {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Header nav */
+    .header__nav .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header__nav-list {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .header__nav-link {
+        font-size: 14px;
+        padding: 14px 10px;
+    }
+
+    /* Hero */
+    .header__content {
+        height: auto;
+        min-height: 60vh;
+        padding: 40px 0;
+    }
+
+    .header__content-title {
+        font-size: 36px;
+    }
+
+    .header__content-subtitle {
+        font-size: 20px;
+        line-height: 26px;
+        margin: 12px 0;
+    }
+
+    .header__content-text {
+        font-size: 15px;
+    }
+
+    .header__content-info {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+        margin-top: 20px;
+    }
+
+    .header__content-price {
+        font-size: 28px;
+        padding: 18px 28px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .header__content-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Product tabs */
+    .product__list {
+        flex-wrap: wrap;
+    }
+
+    .product__link {
+        font-size: 15px;
+        padding: 14px;
+    }
+
+    /* Product cards */
+    .product__cards {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 10px;
+        grid-gap: 15px;
+    }
+
+    .product__box {
+        height: 240px;
+    }
+
+    /* Branch */
+    .branch__title {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .branch__map {
+        height: 350px;
+    }
+
+    /* Footer */
+    .footer__logo {
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+    }
+
+    .footer__logo-phone {
+        text-align: left;
+    }
+
+    .footer__list {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 30px;
+    }
+
+    /* Info (About page) */
+    .info__box {
+        height: 280px;
+    }
+
+    .info__title p {
+        font-size: 32px;
+    }
+
+    .info__text {
+        font-size: 16px;
+    }
+}
+
+
+/* Mobil */
+@media (max-width: 576px) {
+    .container {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    /* Header top */
+    .header__top-list {
+        gap: 8px;
+    }
+
+    .header__top-link {
+        font-size: 14px;
+    }
+
+    /* Header nav logo */
+    .header__nav-logo {
+        font-size: 22px;
+        padding: 8px 12px;
+    }
+
+    .header__nav-link {
+        font-size: 13px;
+        padding: 12px 8px;
+    }
+
+    /* Hero */
+    .header__content-title {
+        font-size: 28px;
+    }
+
+    .header__content-subtitle {
+        font-size: 17px;
+    }
+
+    .header__content-text {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .header__content-price {
+        font-size: 22px;
+        padding: 14px 18px;
+    }
+
+    .header__content-button {
+        font-size: 15px;
+        padding: 12px 24px;
+    }
+
+    /* Product cards */
+    .product__cards {
+        grid-template-columns: 1fr;
+        grid-gap: 12px;
+        padding: 10px;
+    }
+
+    .product__box {
+        height: 220px;
+    }
+
+    .product__title {
+        font-size: 16px;
+    }
+
+    .product__text {
+        font-size: 15px;
+    }
+
+    /* Branch */
+    .branch__title {
+        font-size: 24px;
+        line-height: 32px;
+        margin: 14px 0;
+    }
+
+    .branch__map {
+        height: 260px;
+    }
+
+    /* Footer */
+    .footer__top {
+        padding-top: 20px;
+        padding-bottom: 50px;
+    }
+
+    .footer__logo-link {
+        font-size: 26px;
+        padding: 10px 14px;
+    }
+
+    .footer__logo-phone {
+        font-size: 16px;
+    }
+
+    .footer__link {
+        font-size: 16px;
+    }
+
+    .footer__text {
+        font-size: 14px;
+    }
+
+    .footer__bottom {
+        padding: 14px;
+    }
+
+    /* Info (About page) */
+    .info__box {
+        height: 200px;
+    }
+
+    .info__title p {
+        font-size: 24px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .info__text {
+        font-size: 15px;
+        line-height: 22px;
+    }
+}
